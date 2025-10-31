@@ -28,8 +28,7 @@ export function Hero() {
             Expert Construction Consulting & Management Services
           </h2>
           <p className="text-xl mb-8 text-gray-200">
-            Over 25 years of expertise in construction management, disaster recovery,
-            and federal/state agency coordination
+            Over 25 years of experience in Land development, Commercial and Residential construction projects, construction management, site damage inspections, coordinating and formulating reimbursement grants for disaster recovery projects with federal, state and local agencies.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button 

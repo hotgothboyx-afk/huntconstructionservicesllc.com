@@ -5,17 +5,17 @@ const services = [
   {
     icon: Building2,
     title: "Construction Management",
-    description: "Comprehensive oversight of residential and commercial construction projects from start to finish.",
+    description: "Providing comprehensive construction consulting and management services for both residential and commercial projects. We identify the services needed for your project including budgets, permits, engineers, plans, and construction operations. We provide inspection services throughout your project ensuring that work is performed to contract specifications and work schedules. We help you save you money and time.",
   },
   {
     icon: Shield,
     title: "Disaster Recovery",
-    description: "FEMA project specialist services for disaster recovery and infrastructure rebuilding projects.",
+    description: "Emergency Management Services for Natural Disaster Recovery projects including coordination for oil spill and hazardous waste removal operations.",
   },
   {
     icon: FileCheck,
     title: "Inspections & Permitting",
-    description: "Professional site inspections and coordination with federal, state, and local agencies.",
+    description: "Professional site inspections for water and wastewater construction projects, Land development projects. Construction Projects Permits coordination with federal, state, and local permitting agencies.",
   },
   {
     icon: ClipboardList,
@@ -25,12 +25,12 @@ const services = [
   {
     icon: Users,
     title: "Project Formulation",
-    description: "Expert development of damage descriptions, scopes of work, and project specifications.",
+    description: "Expert development of New Construction Plans, Existing Damage Descriptions, Projects Scope of Work, and Project Specifications.",
   },
   {
     icon: Wrench,
     title: "Infrastructure Services",
-    description: "Specialized services for water/sewer systems, roads, and municipal facility projects.",
+    description: "Specialized Inspection and coordination services for water and sewer systems, driveway and roadway construction.",
   },
 ];
 
@@ -41,8 +41,7 @@ export function Services() {
         <div className="text-center mb-16">
           <h2 className="text-green-800 mb-4">Our Services</h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Providing comprehensive construction consulting and management services
-            for both residential and commercial projects
+            Expert construction consulting services for residential and commercial projects
           </p>
         </div>
 

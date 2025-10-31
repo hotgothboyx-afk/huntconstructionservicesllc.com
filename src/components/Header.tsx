@@ -24,9 +24,9 @@ export function Header() {
                 <Phone className="w-4 h-4" />
                 <span>443-651-9379</span>
               </a>
-              <a href="mailto:jhuntjr@hotmail.com" className="flex items-center gap-2 hover:text-green-100">
+              <a href="mailto:james@huntconstructionservicesllc.com" className="flex items-center gap-2 hover:text-green-100">
                 <Mail className="w-4 h-4" />
-                <span>jhuntjr@hotmail.com</span>
+                <span>james@huntconstructionservicesllc.com</span>
               </a>
             </div>
             <div className="text-sm">
@@ -61,7 +61,7 @@ export function Header() {
             <button onClick={() => scrollToSection("contact")} className="text-gray-700 hover:text-green-700 transition-colors">
               Contact
             </button>
-            <a href="mailto:jhuntjr@hotmail.com">
+            <a href="mailto:james@huntconstructionservicesllc.com">
               <Button className="bg-green-600 hover:bg-green-700 text-white">
                 Book Now
               </Button>
@@ -95,7 +95,7 @@ export function Header() {
             <button onClick={() => scrollToSection("contact")} className="block w-full text-left py-2 text-gray-700 hover:text-green-700 transition-colors">
               Contact
             </button>
-            <a href="mailto:jhuntjr@hotmail.com" className="block">
+            <a href="mailto:james@huntconstructionservicesllc.com" className="block">
               <Button className="w-full bg-green-600 hover:bg-green-700 text-white mt-2">
                 Book Now
               </Button>

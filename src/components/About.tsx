@@ -43,7 +43,7 @@ export function About() {
                   <div>
                     <h3 className="text-gray-900 mb-1">Proven Expertise</h3>
                     <p className="text-gray-600 text-sm">
-                      Extensive experience with FEMA disaster recovery and major infrastructure projects
+                      Extensive experience with Land development and roadway construction to state codes, FEMA disaster recovery projects, and major environmental projects.
                     </p>
                   </div>
                 </div>

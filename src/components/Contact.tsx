@@ -38,8 +38,8 @@ export function Contact() {
                   </div>
                   <div>
                     <h3 className="text-gray-900 mb-1">Email</h3>
-                    <a href="mailto:jhuntjr@hotmail.com" className="text-green-700 hover:text-green-800">
-                      jhuntjr@hotmail.com
+                    <a href="mailto:james@huntconstructionservicesllc.com" className="text-green-700 hover:text-green-800">
+                      james@huntconstructionservicesllc.com
                     </a>
                   </div>
                 </div>
@@ -69,7 +69,7 @@ export function Contact() {
                 experience, we're ready to help you succeed.
               </p>
               <div className="space-y-4">
-                <a href="mailto:jhuntjr@hotmail.com" className="block">
+                <a href="mailto:james@huntconstructionservicesllc.com" className="block">
                   <Button className="w-full bg-white hover:bg-gray-100 font-semibold" style={{ color: '#166534' }}>
                     Book Now
                   </Button>

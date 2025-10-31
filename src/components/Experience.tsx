@@ -15,8 +15,8 @@ const positions: Position[] = [
     role: "Reservist, Site Inspector & Project Specialist",
     period: "2017–Present",
     responsibilities: [
-      "Develops Damage Descriptions, Scopes of Work, and Cost Estimates for recovery projects",
-      "Extensive experience with FEMA disasters DR4393, DR4339, DR4331, DR4085, and others",
+      "Developed Damage Descriptions, Scopes of Work, and Cost Estimates for recovery projects",
+      "Worked extensively with FEMA disasters DR4393, DR4339, DR4331, DR4085, and others",
       "Managed teams of reservists and specialists across multiple FEMA branches (PR, MS, WV, NC)",
       "Formulated large-scale construction estimates using RS Means and CEF formats",
       "Conducted site inspections for infrastructure, public facilities, and municipal properties",
@@ -28,10 +28,10 @@ const positions: Position[] = [
     role: "Construction Inspector II – Washington Suburban Sanitary Commission (WSSC)",
     period: "2015–2017",
     responsibilities: [
-      "Oversaw construction and restoration of water/sewer systems, roads, and public facilities",
+      "Inspected construction and restoration of water/sewer systems, roads, and public water connections",
       "Ensured compliance with contract plans, materials, and safety standards",
-      "Prepared inspection reports, progress documentation, and contractor payment approvals",
-      "Led meetings with agencies and contractors to resolve field issues",
+      "Prepared inspection reports, project progress documentation, and contractor payment approvals",
+      "Led meetings with agencies and contractors to resolve field construction issues",
     ],
   },
   {
@@ -49,34 +49,34 @@ const positions: Position[] = [
     period: "2013–2014",
     responsibilities: [
       "Supported FEMA and NY State operations for Hurricane Sandy recovery",
-      "Managed multimillion-dollar hospital reconstruction projects (Bellevue, Coney Island, Harlem)",
+      "Provided consultation for multimillion-dollar hospital reconstruction projects (Bellevue, Coney Island, Harlem)",
       "Developed and justified cost estimates for major infrastructure rebuilds",
     ],
   },
   {
-    company: "CAO/Capital Projects Administration – Jacobs Engineers",
-    role: "Project Manager & Estimator",
+    company: "CAO/Capital Projects Administration – Royal Engineers/Jacobs Engineers",
+    role: "Project Manager & Construction Cost Estimator",
     period: "",
     responsibilities: [
       "Secured over $35 million in construction grant funding for City of New Orleans rebuilding projects",
-      "Oversaw project closeouts, scope revisions, and cost justifications post–Hurricanes Katrina, Ike, and Gustav",
+      "Oversaw project closeouts, scope revisions, and cost justifications post Hurricanes Katrina, Rita, Ike, and Gustav",
     ],
   },
   {
-    company: "FEMA – Hurricane Katrina/Rita Recovery",
-    role: "Lead Project Specialist Consultant",
+    company: "NISTAC Dewberry Engineers",
+    role: "FEMA – Hurricane Katrina/Rita Recovery\nLead Public Assistance Coordinator, Project Specialist, Consultant",
     period: "2005–2013",
     responsibilities: [
-      "Supported HANO's $53M rebuilding project and various municipal restoration efforts",
-      "Oversaw construction projects for hospitals, public housing, and wastewater systems",
+      "Supported CNO and HANO's $53M rebuilding projects and various municipal restoration and rebuilding projects by providing site inspections and formulating reimbursement grants.",
+      "Formulated Damage Site Inspections and reimbursement grants for hospitals, public housing, and wastewater systems construction projects.",
     ],
   },
   {
-    company: "Land Development & Construction",
+    company: "Land Development, Residential and Commercial Construction",
     role: "General Contractor – BEBE & Hunt, Inc.",
     period: "1991–2005",
     responsibilities: [
-      "Developed residential communities and built new homes throughout Greensboro, NC",
+      "Developed residential communities, commercial apartment complexes, individual site built new homes throughout Greensboro, NC and Guilford county NC",
     ],
   },
   {
@@ -84,14 +84,14 @@ const positions: Position[] = [
     role: "Field Auditor, Investigator, and Wage & Hour Investigator",
     period: "1981–1988",
     responsibilities: [
-      "Field Auditor for pension plan compliance (AFLCIO, AFSCME)",
-      "Investigator, Howard County Office of Human Rights – enforced Civil Rights and Fair Housing laws",
-      "Wage and Hour Investigator, Maryland Dept. of Labor – site audits and legal compliance enforcement",
+      "Performed field audits for pension plan compliance (AFLCIO, AFSCME)",
+      "Served as Investigator, Howard County Office of Human Rights – enforced Civil Rights and Fair Housing laws",
+      "Conducted wage and hour investigations, Maryland Dept. of Labor – performed site audits and legal compliance enforcement",
     ],
   },
   {
     company: "Real Estate Agent/Broker",
-    role: "Licensed in Maryland",
+    role: "NC, VA, MD\nCurrently Licensed in Maryland",
     period: "1984–Present",
     responsibilities: [],
   },
