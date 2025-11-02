@@ -904,14 +904,14 @@
     background-image: linear-gradient(var(--tw-gradient-stops));
   }
 
-  .from-gray-900\/90 {
-    --tw-gradient-from: color-mix(in srgb, oklch(.21 .034 264.665) 90%, transparent);
+  .from-gray-900\/60 {
+    --tw-gradient-from: color-mix(in srgb, oklch(.21 .034 264.665) 60%, transparent);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
   @supports (color: color-mix(in lab, red, red)) {
-    .from-gray-900\/90 {
-      --tw-gradient-from: color-mix(in oklab, var(--color-gray-900) 90%, transparent);
+    .from-gray-900\/60 {
+      --tw-gradient-from: color-mix(in oklab, var(--color-gray-900) 60%, transparent);
     }
   }
 
@@ -925,14 +925,14 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
-  .to-gray-900\/70 {
-    --tw-gradient-to: color-mix(in srgb, oklch(.21 .034 264.665) 70%, transparent);
+  .to-gray-900\/40 {
+    --tw-gradient-to: color-mix(in srgb, oklch(.21 .034 264.665) 40%, transparent);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
   @supports (color: color-mix(in lab, red, red)) {
-    .to-gray-900\/70 {
-      --tw-gradient-to: color-mix(in oklab, var(--color-gray-900) 70%, transparent);
+    .to-gray-900\/40 {
+      --tw-gradient-to: color-mix(in oklab, var(--color-gray-900) 40%, transparent);
     }
   }
 
