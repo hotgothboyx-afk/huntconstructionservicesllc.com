@@ -10,8 +10,8 @@ export function About() {
           {/* Left Column - Image */}
           <div className="relative">
             <ImageWithFallback
-              src="https://images.unsplash.com/photo-1758518725921-1eb74ed293be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBvZmZpY2UlMjBjb25zdWx0YXRpb258ZW58MXx8fHwxNzYxNDg2NDU5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-              alt="Professional consultation"
+              src="https://images.unsplash.com/photo-1619486216985-ba6dd488738b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb25zdHJ1Y3Rpb24lMjBidWlsZGluZyUyMHNpdGV8ZW58MXx8fHwxNzYyMTI4NDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Construction building site"
               className="w-full h-[400px] object-cover rounded-lg shadow-lg"
             />
             <div className="absolute -bottom-6 -right-6 bg-green-700 text-white p-6 rounded-lg shadow-xl">
